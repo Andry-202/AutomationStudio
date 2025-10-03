@@ -19,8 +19,7 @@ void FB_Motor(struct FB_Motor* inst)
 	FB_Integrator(&inst->integrator);
 	//inst->w = inst->integrator.out;
 	inst->w = inst->integrator.out*inst->dt;*/
-	
-
+	/*soundcheck
 	/*inst->integrator.dt = inst->dt;
 	REAL a = inst->u / inst->ke - inst->w;
 	REAL b = a / inst->Tm;
